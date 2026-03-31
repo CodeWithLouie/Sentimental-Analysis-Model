@@ -1,0 +1,29 @@
+# Core NLP
+transformers==4.40.0
+torch==2.2.2
+sentencepiece==0.2.0
+
+# Scrapers
+praw==7.7.1
+feedparser==6.0.11
+yfinance==0.2.38
+requests==2.31.0
+beautifulsoup4==4.12.3
+lxml==5.2.1
+
+# Scheduling & CLI
+apscheduler==3.10.4
+click==8.1.7
+python-dotenv==1.0.1
+
+# Data & Storage
+pandas==2.2.2
+numpy==1.26.4
+
+# Dashboard
+plotly==5.22.0
+jinja2==3.1.4
+
+# Utilities
+tqdm==4.66.4
+colorlog==6.8.2
